@@ -1,0 +1,13 @@
+{
+    "name": "harmoniq",
+    "version": "0.1.0",
+    "description": "A classless CSS system for harmonious typography, spacing, and fluid design.",
+    "main": "dist/harmoniq.css",
+    "style": "dist/harmoniq.css",
+    "files": [
+        "dist"
+    ],
+    "keywords": ["css", "typography", "design-system", "classless"],
+    "author": "TonNom",
+    "license": "MIT"
+}
